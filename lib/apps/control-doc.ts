@@ -15,7 +15,7 @@ export const controlDoc: PlatformApp = {
   href: "/",
   features: [
     "Centralizá empleados, flota y subcontratistas",
-    "Auditoría con OCR para eliminar errores de carga",
+    "Auditoría asistida por OCR para reducir errores de carga",
     "Flujo de aprobación con historial y versiones",
     "Conversión automática de adjuntos a PDF",
     "Tableros de control para toma de decisiones",
@@ -28,9 +28,9 @@ export const controlDoc: PlatformApp = {
     requiresPermissions: true,
   },
   seo: {
-    title: "ControlDoc | Software de Gestión y Control Documental",
+    title: "ControlDoc | Software de control documental para empresas",
     description:
-      "Software de control documental y gestión de documentos para empresas en Latam. Auditoría con OCR, alertas de vencimientos y trazabilidad de aprobaciones.",
+      "Software de control documental para contratistas, personal y flota. Alertas de vencimientos, auditoría asistida por OCR y trazabilidad. Solicitá una demo.",
     canonicalPath: "/",
     socialImage: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/documento-0W2O7GyQ89nJ0Kxpi6kB6aYM0TVYt1.png",
     categoryLabel: "Software de Gestión y Control Documental",
@@ -229,7 +229,7 @@ export const controlDoc: PlatformApp = {
       {
         title: "Flujo de Trabajo y Versiones",
         description:
-          "Cada documento tiene un ciclo de vida: Pendiente, Aprobado o Rechazado con comentario. Mantené el historial de versiones para cumplir con cualquier auditoría externa.",
+          "Cada documento tiene un ciclo de vida: Pendiente, Aprobado o Rechazado con comentario. Mantené el historial de versiones como evidencia para auditorías externas.",
         icon: Receipt,
       },
       {
@@ -255,7 +255,7 @@ export const controlDoc: PlatformApp = {
       {
         title: "Control de Contratistas",
         description:
-          "Asegurá que tus proveedores cumplan con toda la normativa antes de ingresar a planta, centralizando la recepción y auditoría de sus seguros y aportes.",
+          "Revisá la vigencia y aprobación de la documentación de proveedores antes de su ingreso a planta, centralizando la recepción y auditoría de sus seguros y aportes.",
       },
       {
         title: "Gestión de Flota Vehicular",
@@ -282,7 +282,7 @@ export const controlDoc: PlatformApp = {
       {
         question: "¿Sirve para empresas en México, Chile, Colombia o Perú?",
         answer:
-          "Sí. ControlDoc opera como SaaS en toda Latinoamérica y funciona para empresas en Argentina, México, Chile, Colombia, Perú, Uruguay, Paraguay, Bolivia y Ecuador. La plataforma se adapta a las normativas locales de RRHH, HSE y compliance corporativo.",
+          "Sí. ControlDoc opera como SaaS en toda Latinoamérica y funciona para empresas en Argentina, México, Chile, Colombia, Perú, Uruguay, Paraguay, Bolivia y Ecuador. La empresa define los requisitos documentales según su operación y la normativa aplicable; ControlDoc no reemplaza el asesoramiento profesional.",
       },
       {
         question: "¿Funciona para pymes o solo para empresas grandes?",
@@ -302,7 +302,7 @@ export const controlDoc: PlatformApp = {
       {
         question: "¿Es seguro para manejar datos de múltiples clientes?",
         answer:
-          "Sí. Contamos con un sistema de aislamiento de datos que permite a consultoras y empresas BPO gestionar la documentación de sus clientes sin riesgo de cruce de información.",
+          "Sí. Contamos con un sistema de aislamiento de datos que permite a consultoras y empresas BPO gestionar la documentación de sus clientes con separación de información entre clientes y permisos de acceso.",
       },
       {
         question: "¿Qué pasa si un documento es rechazado?",
@@ -311,8 +311,8 @@ export const controlDoc: PlatformApp = {
       },
     ],
     finalCta: {
-      primaryLabel: "Comenzar con ControlDoc",
-      primaryHref: "/",
+      primaryLabel: "Solicitar una demo",
+      primaryHref: "/contacto",
       secondaryLabel: "Conocer el ecosistema ControlApps",
       secondaryHref: "https://controlapp.vercel.app",
     },
