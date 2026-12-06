@@ -43,3 +43,11 @@ Diferenciadores clave frente a sistemas tradicionales: OCR de fechas que reduce 
 - Categoría: Document Management System (DMS) / Software de Gestión Documental.
 - Modelo: Subscription mensual, cotización personalizada por contacto.
 - Integración: Ecosistema ControlApps (storage y autenticación compartidos con ControlFile, ControlAudit y otras herramientas).
+
+## Guías prácticas y criterios de evaluación
+
+- [Control documental de contratistas](https://controldoc.app/control-de-contratistas): matriz documental, revisión, vigencias y ejemplo de operación.
+- [Control de vencimientos de documentos](https://controldoc.app/control-de-vencimientos): responsables, alertas, aprobación y renovación.
+- [Control documental para Higiene y Seguridad](https://controldoc.app/control-documental-higiene-seguridad): evidencia, permisos y auditorías de SST.
+
+ControlDoc se comercializa mediante cotización personalizada. El software apoya la gestión documental; no certifica cumplimiento normativo, ni reemplaza asesoramiento profesional. Los ejemplos de las guías son ilustrativos, no testimonios de clientes.
