@@ -90,8 +90,8 @@ const rows: Row[] = [
     feature: "Modelo de precios",
     cells: [
       { value: "A medida", note: "Cotización según necesidades" },
-      { value: "Enterprise", note: "Desde varios cientos USD/mes" },
-      { value: "Enterprise", note: "Desde varios cientos USD/mes" },
+      { value: "Consultar", note: "Según plan y proveedor" },
+      { value: "Consultar", note: "Según plan y proveedor" },
       { value: "M365" },
       { value: "Por GB" },
     ],
@@ -142,8 +142,6 @@ const articleSchema = {
   description:
     "Comparativa entre ControlDoc y los principales sistemas de gestión documental del mercado.",
   inLanguage: "es",
-  datePublished: "2024-01-01",
-  dateModified: new Date().toISOString().split("T")[0],
   url: absoluteUrl("/comparativa"),
   author: { "@type": "Organization", name: "ControlDoc", url: absoluteUrl("/") },
   publisher: { "@type": "Organization", name: "ControlDoc", url: absoluteUrl("/") },
@@ -168,10 +166,11 @@ export default function ComparativaPage() {
         </h1>
         <p className="text-lg text-slate-600 max-w-3xl mx-auto">
           Cómo se compara ControlDoc con los principales sistemas de gestión y control documental
-          del mercado. Funcionalidades, precios y para qué tipo de empresa es cada uno.
+          del mercado. Funcionalidades, modelos comerciales y para qué tipo de empresa es cada uno.
         </p>
       </header>
 
+      <p className="text-sm text-slate-600 mb-6">Comparación orientativa elaborada por ControlDoc. Las funciones y condiciones de terceros pueden variar según el plan, las integraciones y la configuración. Confirmá cada requisito con el proveedor antes de decidir.</p>
       <section className="mb-12 overflow-x-auto">
         <table className="w-full min-w-[720px] border-collapse bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
           <thead>
@@ -239,7 +238,7 @@ export default function ComparativaPage() {
             Si tu empresa requiere flujos documentales hiper-personalizados con integraciones
             on-premise complejas, automatizaciones tipo RPA o regulaciones tipo FDA 21 CFR Part
             11, los DMS empresariales tradicionales pueden ser más adecuados. ControlDoc se
-            enfoca en cubrir el 90% de los casos de control documental con UX moderna y precio
+            enfoca en el control documental operativo con una interfaz moderna y precio
             accesible, no en sustituir suites enterprise.
           </p>
         </article>
