@@ -52,7 +52,7 @@ export function ControlDocLanding() {
 
               <div className="flex flex-wrap gap-3 mb-12">
                 <Link
-                  href="#funcionalidades"
+                  href={landingContent.finalCta.primaryHref}
                   className="bg-blue-600 text-white px-6 py-3 rounded-lg text-sm font-semibold shadow-lg shadow-blue-200/70 hover:bg-blue-700 transition-colors"
                 >
                   {landingContent.finalCta.primaryLabel}
@@ -184,7 +184,7 @@ export function ControlDocLanding() {
           <div className="mb-12">
             <h2 className="text-3xl font-bold text-slate-900 mb-3">¿Por qué elegir {app.name} como software de control documental?</h2>
             <p className="text-slate-600 max-w-xl">
-              Disenado para que el equipo trabaje con fluidez desde el primer dia.
+              Diseñado para que el equipo trabaje con fluidez desde el primer día.
             </p>
           </div>
           <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -234,7 +234,7 @@ export function ControlDocLanding() {
           <div className="mb-12">
             <h2 className="text-3xl font-bold text-slate-900 mb-3">Casos de uso del control documental</h2>
             <p className="text-slate-600 max-w-xl">
-              Como {app.name} encaja en procesos reales de negocio.
+              Cómo {app.name} encaja en procesos reales de negocio.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
@@ -246,6 +246,26 @@ export function ControlDocLanding() {
                 <h3 className="text-base font-semibold text-slate-900 mb-2">{useCase.title}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{useCase.description}</p>
               </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-16 border-b border-slate-100">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold text-slate-900 mb-3">Guías prácticas de control documental</h2>
+          <p className="text-slate-600 mb-8">Criterios para organizar la documentación y evaluar un software antes de contratarlo.</p>
+          <div className="grid md:grid-cols-3 gap-5">
+            {[
+              { href: "/control-de-contratistas", title: "Control documental de contratistas", text: "Organizá requisitos por empresa, persona y operación." },
+              { href: "/control-de-vencimientos", title: "Control de vencimientos de documentos", text: "Definí responsables, plazos y alertas para evitar omisiones." },
+              { href: "/control-documental-higiene-seguridad", title: "Control documental para Higiene y Seguridad", text: "Prepará evidencia documental para auditorías y gestión de SST." },
+            ].map((guide) => (
+              <Link key={guide.href} href={guide.href} className="block rounded-2xl border border-slate-200 p-6 hover:border-blue-400">
+                <h3 className="font-semibold text-blue-700 mb-2">{guide.title}</h3>
+                <p className="text-sm text-slate-600">{guide.text}</p>
+                <span className="mt-4 block text-sm font-semibold text-blue-700">Leer guía</span>
+              </Link>
             ))}
           </div>
         </div>
@@ -276,11 +296,11 @@ export function ControlDocLanding() {
             Listo para empezar con {app.name}
           </h2>
           <p className="text-slate-400 mb-8 leading-relaxed">
-            Moderniza el control de cumplimiento de tu empresa con una plataforma disenada para operar con eficiencia y trazabilidad real.
+            Modernizá el control documental de tu empresa. Coordiná una demostración para evaluar cómo se adapta a tu operación.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <Link
-              href="#funcionalidades"
+              href={landingContent.finalCta.primaryHref}
               className="bg-blue-600 text-white px-6 py-3 rounded-lg text-sm font-semibold hover:bg-blue-500 transition-colors"
             >
               {landingContent.finalCta.primaryLabel}

@@ -1,6 +1,5 @@
 import Features from "../../components/Funcionalidades/Features"
 import FeaturesPro from "../../components/Funcionalidades/FeaturesPro"
-import Head from "next/head"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -24,6 +23,7 @@ export const metadata: Metadata = {
     "documentación obligatoria Argentina",
     "gestión ISO 9001 documental",
   ],
+  alternates: { canonical: "https://controldoc.app/funcionalidades" },
   robots: {
     index: true,
     follow: true,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://controldoc.app/og-image.png",
+        url: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/documento-0W2O7GyQ89nJ0xpi6kB6aYM0TVYt1.png",
         width: 1200,
         height: 630,
         alt: "Funcionalidades de ControlDoc",
@@ -47,16 +47,13 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Funcionalidades de ControlDoc",
     description: "Soluciones profesionales para el control documental y normativo.",
-    images: ["https://controldoc.app/og-image.png"],
+    images: ["https://hebbkx1anhila5yf.public.blob.vercel-storage.com/documento-0W2O7GyQ89nJ0xpi6kB6aYM0TVYt1.png"],
   },
 }
 
 export default function FuncionalidadesPage() {
   return (
     <>
-      <Head>
-        <link rel="canonical" href="https://controldoc.app/funcionalidades" />
-      </Head>
 
       <div className="min-h-screen text-foreground pt-20 px-4">
         {" "}
@@ -84,11 +81,8 @@ export default function FuncionalidadesPage() {
                     "Plataforma de gestión documental empresarial con automatización y cumplimiento normativo",
                   applicationCategory: "BusinessApplication",
                   operatingSystem: "Web",
-                  offers: {
-                    "@type": "Offer",
-                    price: "0",
-                    priceCurrency: "USD",
-                  },
+                  url: "https://controldoc.app/",
+                  "@id": "https://controldoc.app/#software",
                 },
                 publisher: {
                   "@type": "Organization",
@@ -96,7 +90,7 @@ export default function FuncionalidadesPage() {
                   url: "https://controldoc.app",
                   logo: {
                     "@type": "ImageObject",
-                    url: "https://controldoc.app/logo.png",
+                    url: "https://controldoc.app/icon-512.png",
                   },
                 },
               }),

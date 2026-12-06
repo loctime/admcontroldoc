@@ -1,0 +1,13 @@
+import type { Metadata } from "next"
+import { DocumentGuide } from "@/components/document-guide"
+import { StructuredData } from "@/components/structured-data"
+
+const url = "https://controldoc.app/control-de-vencimientos"
+const title = "Control de vencimientos de documentos: cómo automatizarlo"
+const description = "Guía para controlar fechas de vencimiento, alertas, responsables y renovación de documentación de empleados, vehículos y contratistas."
+
+export const metadata: Metadata = { title: title + " | ControlDoc", description, alternates: { canonical: url }, openGraph: { type: "article", title, description, url, siteName: "ControlDoc", locale: "es_AR" } }
+
+export default function Page() {
+  return <><StructuredData data={{ "@context": "https://schema.org", "@type": "Article", headline: title, description, url, mainEntityOfPage: url, inLanguage: "es-AR", author: { "@type": "Organization", name: "ControlDoc", url: "https://controldoc.app/" } }} /><DocumentGuide title={title} intro={"El control de vencimientos documentales es el proceso de identificar fechas de vigencia, asignar responsables y renovar documentos a tiempo. Una carpeta compartida permite almacenar archivos, pero no necesariamente ofrece seguimiento automático de cada requisito."} sections={[["1. Construí un inventario de vigencias","Registrá el titular, tipo de documento, fecha de emisión, fecha de vencimiento cuando aplique y persona responsable. No asignes un vencimiento ficticio a documentos sin fecha de caducidad; definí su criterio de revisión por separado."],["2. Establecé alertas según el riesgo","Una pauta ilustrativa es avisar con 30, 15 y 7 días de anticipación. Adaptá los plazos al tiempo de renovación de cada documento y escalá las incidencias a quien pueda resolverlas."],["3. Separá vigencia y aprobación","Un documento puede no haber vencido y, aun así, estar pendiente de revisión. Diferenciá ambas condiciones para evitar interpretar una fecha futura como aprobación automática."],["4. Probá la automatización","Verificá que el sistema permita identificar documentos próximos a vencer, notificar responsables y mantener versiones anteriores. ControlDoc incorpora semáforo de vigencia, alertas por correo y OCR que propone fechas para verificación humana."]]} checklist={["Responsable por documento","Fecha validada por el revisor","Avisos según plazo de renovación","Estado de aprobación separado de vigencia","Registro de renovación y versiones"]} example={"Ejemplo ilustrativo: una empresa registra pólizas de vehículos, licencias y capacitaciones de su personal. El equipo revisa semanalmente los próximos vencimientos y prioriza las renovaciones según el plazo requerido por cada proveedor."} /></>
+}

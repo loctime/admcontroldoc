@@ -61,9 +61,6 @@ export function createAppMetadata(app: PlatformApp): Metadata {
   }
 }
 
-const BUILD_DATE = new Date().toISOString().split("T")[0]
-const PUBLISHED_DATE = "2024-01-01"
-
 export function getAppSchemas(app: PlatformApp) {
   const faqSchema = app.landingContent.faq.length
     ? {
@@ -94,12 +91,7 @@ export function getAppSchemas(app: PlatformApp) {
         ],
         url: absoluteUrl("/"),
         description: app.seo.description,
-        sameAs: [
-          "https://controlapp.vercel.app",
-          "https://controlaudit.app",
-          "https://controlfile.app",
-        ],
-        foundingDate: "2024",
+        logo: absoluteUrl("/icon-512.png"),
         email: "soporte@controldoc.app",
         telephone: "+54 9 336 434-5088",
         contactPoint: [
@@ -150,6 +142,7 @@ export function getAppSchemas(app: PlatformApp) {
       },
       {
         "@type": "SoftwareApplication",
+        "@id": absoluteUrl("/#software"),
         name: app.name,
         alternateName: [
           "Software de Control Documental",
@@ -157,8 +150,8 @@ export function getAppSchemas(app: PlatformApp) {
           "ControlDoc DMS",
           "Plataforma de Gestión Documental",
         ],
-        applicationCategory: app.seo.categoryLabel,
-        applicationSubCategory: "BusinessApplication",
+        applicationCategory: "BusinessApplication",
+        applicationSubCategory: app.seo.categoryLabel,
         operatingSystem: "Web",
         inLanguage: siteConfig.siteLanguage,
         description: app.seo.description,
@@ -168,8 +161,6 @@ export function getAppSchemas(app: PlatformApp) {
           "@id": absoluteUrl("/#organization"),
         },
         keywords: [app.seo.keywords.primary, ...app.seo.keywords.secondary].join(", "),
-        datePublished: PUBLISHED_DATE,
-        dateModified: BUILD_DATE,
         offers: {
           "@type": "Offer",
           category: "Subscription",
@@ -190,21 +181,12 @@ export function getAppSchemas(app: PlatformApp) {
         })),
       },
       {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Inicio",
-            item: absoluteUrl("/"),
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: app.name,
-            item: absoluteUrl(app.seo.canonicalPath),
-          },
-        ],
+        "@type": "WebSite",
+        "@id": absoluteUrl("/#website"),
+        url: absoluteUrl("/"),
+        name: siteConfig.name,
+        inLanguage: "es-AR",
+        publisher: { "@id": absoluteUrl("/#organization") },
       },
       faqSchema,
     ].filter(Boolean),

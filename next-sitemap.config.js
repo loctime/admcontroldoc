@@ -27,7 +27,8 @@ const privatePaths = ['/admin', '/login', '/dashboard'];
 module.exports = {
   siteUrl: 'https://controldoc.app',
   generateRobotsTxt: true,
-  exclude: privatePaths,
+  exclude: [...privatePaths, ...privatePaths.map((path) => `${path}/*`)],
+  autoLastmod: false,
   robotsTxtOptions: {
     policies: [
       { userAgent: '*', allow: '/', disallow: privatePaths },
