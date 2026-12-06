@@ -7,12 +7,13 @@ import Header from "../components/layout/Header"
 import Footer from "../components/layout/Footer"
 import AppThemeProvider from "../components/theme-provider"
 import { controlDoc } from "@/lib/apps/control-doc"
-import { createAppMetadata } from "@/lib/seo"
 
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  ...createAppMetadata(controlDoc),
+  metadataBase: new URL("https://controldoc.app"),
+  title: controlDoc.seo.title,
+  description: controlDoc.seo.description,
   icons: {
     icon: [
       { url: "/favicon.ico" },
@@ -41,7 +42,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html suppressHydrationWarning>
+    <html lang="es-AR" suppressHydrationWarning>
       <body className={`${inter.className} min-h-screen`}>
         <AppThemeProvider>
           <Header />
